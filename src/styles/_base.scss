@@ -1,0 +1,131 @@
+@use 'breakpoints' as bp;
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+
+  @media (max-width: bp.$phone) {
+    scroll-padding-top: 80px;
+  }
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  background-image:
+    linear-gradient(0deg, #b6d1ff05 1px, transparent 1px),
+    linear-gradient(90deg, #b6d1ff05 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  color: inherit;
+}
+
+a,
+button {
+  outline-offset: 4px;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--accent) !important;
+}
+
+p,
+h1,
+h2,
+h3 {
+  margin: 0;
+}
+
+p {
+  color: var(--muted);
+}
+
+.skip-link {
+  position: fixed;
+  left: 10px;
+  top: -100px;
+  background: var(--accent);
+  color: var(--bg);
+  padding: 10px;
+  z-index: 99;
+
+  &:focus {
+    top: 10px;
+  }
+}
+
+main {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 32px 34px 52px;
+
+  @media (max-width: bp.$tablet) {
+    padding: 24px 23px 40px;
+  }
+
+  @media (max-width: bp.$phone) {
+    padding: 18px 14px 22px;
+  }
+}
+
+section {
+  margin: 0 0 58px;
+  scroll-margin-top: 24px;
+
+  @media (max-width: bp.$phone) {
+    margin-bottom: 38px;
+  }
+}
+
+footer {
+  padding: 19px 34px 23px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+  color: var(--muted);
+  font-size: 12px;
+
+  @media (max-width: bp.$phone) {
+    padding: 16px 14px;
+    font-size: 11px;
+  }
+
+  a {
+    color: var(--accent);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}

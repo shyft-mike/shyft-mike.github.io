@@ -1,0 +1,49 @@
+@use 'breakpoints' as bp;
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+
+  @media (max-width: bp.$phone) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.skill-panel {
+  padding: 22px;
+
+  h3 {
+    font-size: 21px;
+    line-height: 1.25;
+    margin-bottom: 9px;
+    letter-spacing: -0.02em;
+    text-shadow: 1px 1px #000;
+    font-weight: 720;
+    color: #fff;
+  }
+
+  p {
+    line-height: 1.62;
+    font-size: 15px;
+    margin-bottom: 15px;
+  }
+
+  .tag {
+    font-size: 13px;
+    padding: 6px 9px;
+  }
+}
+
+.skill-icon {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #edf1ff80;
+  flex: none;
+  margin-bottom: 13px;
+  background: #0005;
+  color: var(--accent);
+  border-radius: 5px;
+}

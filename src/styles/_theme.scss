@@ -1,0 +1,127 @@
+:root {
+  --bg: #060812;
+  --rail: #090c1a;
+  --panel: #101b42;
+  --panel-hi: #172c60;
+  --line: #516184;
+  --muted: #d2dcf1;
+  --text: #f8f9ff;
+  --accent: #9cecff;
+  --accent-strong: #5ed4f0;
+  --accent-bg: #172a6c;
+  --tint: #8db9f5;
+  --glow: #253aab;
+  --success: #a1ffc0;
+  --theme-swatch: #3344f1;
+  --display-font:
+    ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Consolas,
+    'Liberation Mono', monospace;
+  --mako-font:
+    ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+  --mako-font-size: 16px;
+  --mako-line-height: 1.5;
+  --mako-text-shadow: 1px 1px 0 #0009;
+  --mako-cursor-url: none;
+  color-scheme: dark;
+  font-family: var(--mako-font);
+  color: var(--text);
+  background: var(--bg);
+
+  &[data-portfolio-theme='amethyst'] {
+    --bg: #10091a;
+    --rail: #170f23;
+    --panel: #29123f;
+    --panel-hi: #3c1c58;
+    --line: #866aa5;
+    --muted: #eadbf5;
+    --text: #fbf6ff;
+    --accent: #f0b9ff;
+    --accent-strong: #e78cff;
+    --accent-bg: #431c65;
+    --tint: #ce9cf3;
+    --glow: #7134ad;
+  }
+
+  &[data-portfolio-theme='mako'] {
+    --bg: #061512;
+    --rail: #071d18;
+    --panel: #0f392e;
+    --panel-hi: #16503f;
+    --line: #568f7e;
+    --muted: #d4f2e6;
+    --text: #f3fff8;
+    --accent: #a6ffcf;
+    --accent-strong: #68f2b1;
+    --accent-bg: #145a45;
+    --tint: #78deb6;
+    --glow: #168268;
+  }
+
+  &[data-portfolio-theme='crimson'] {
+    --bg: #17080e;
+    --rail: #210e16;
+    --panel: #421725;
+    --panel-hi: #661e37;
+    --line: #a1647b;
+    --muted: #f4d8e4;
+    --text: #fff5f9;
+    --accent: #ffbdca;
+    --accent-strong: #ff9bac;
+    --accent-bg: #661b36;
+    --tint: #f39fb8;
+    --glow: #a83f61;
+  }
+
+  &[data-portfolio-theme='midnight'] {
+    --bg: #080a10;
+    --rail: #10131d;
+    --panel: #191d2b;
+    --panel-hi: #2a3040;
+    --line: #677389;
+    --muted: #dae0ed;
+    --text: #f2f4ff;
+    --accent: #c1d8ff;
+    --accent-strong: #a0bcf7;
+    --accent-bg: #283b5d;
+    --tint: #9fb6df;
+    --glow: #3a507c;
+  }
+
+  &[data-portfolio-theme='gold'] {
+    --bg: #171006;
+    --rail: #261b0d;
+    --panel: #49330d;
+    --panel-hi: #6b4b11;
+    --line: #a78a4d;
+    --muted: #fae6bd;
+    --text: #fff8e8;
+    --accent: #ffdc7d;
+    --accent-strong: #ffd060;
+    --accent-bg: #674811;
+    --tint: #e5c577;
+    --glow: #97721f;
+  }
+}
+
+.theme-choice {
+  &.amethyst {
+    --theme-swatch: #b369ff;
+  }
+
+  &.mako {
+    --theme-swatch: #54e5bd;
+  }
+
+  &.crimson {
+    --theme-swatch: #e9587c;
+  }
+
+  &.midnight {
+    --theme-swatch: #596988;
+  }
+
+  &.gold {
+    --theme-swatch: #f0c25d;
+  }
+}

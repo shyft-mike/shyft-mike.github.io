@@ -1,0 +1,150 @@
+@media print {
+  html,
+  body {
+    background: white !important;
+    color: #111 !important;
+    --text: #111;
+    --muted: #444;
+    --accent: #333;
+    --line: #bbb;
+    --panel: white;
+    --panel-hi: white;
+    --bg: white;
+    --tint: #aaa;
+  }
+
+  .sidebar,
+  .topbar,
+  footer,
+  #work,
+  #lab,
+  #about,
+  .hero-aside,
+  .hero-actions,
+  .hero-kicker,
+  .print,
+  .skip-link {
+    display: none !important;
+  }
+
+  main {
+    padding: 0;
+    max-width: none;
+  }
+
+  .hero {
+    display: block;
+    border: 0 !important;
+    box-shadow: none !important;
+    background: white !important;
+  }
+
+  .panel {
+    background: white !important;
+    box-shadow: none !important;
+    border: 0 !important;
+    padding: 0;
+
+    p {
+      color: #444 !important;
+    }
+  }
+
+  .hero-section,
+  section {
+    margin-bottom: 19px;
+  }
+
+  .section-head {
+    margin-bottom: 8px;
+
+    h2::before {
+      display: none;
+    }
+  }
+
+  .timeline-item {
+    page-break-inside: avoid;
+    padding-bottom: 15px;
+  }
+
+  .timeline-content {
+    p {
+      font-size: 12px;
+    }
+
+    h3 {
+      font-size: 17px;
+    }
+
+    .role {
+      color: #444 !important;
+    }
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .skill-panel {
+    break-inside: avoid;
+
+    h3 {
+      font-size: 16px;
+    }
+
+    p {
+      font-size: 12px;
+      margin-bottom: 5px;
+    }
+  }
+
+  .skill-icon {
+    display: none;
+  }
+
+  .education {
+    padding-top: 8px;
+  }
+
+  .hero h1,
+  .hero h2 {
+    br {
+      display: inline;
+
+      &::after {
+        content: ' ';
+      }
+    }
+  }
+
+  .mako-window,
+  .mako-button,
+  .mako-badge {
+    box-shadow: none !important;
+    border: 0 !important;
+    text-shadow: none !important;
+    color: #111 !important;
+    background: white !important;
+  }
+
+  .tag {
+    border: 1px solid #ccc !important;
+  }
+
+  .hero h1,
+  .hero h2,
+  .section-head h2,
+  .project-card h3,
+  .timeline-content h3 {
+    font-family: system-ui !important;
+    color: #111 !important;
+    text-shadow: none !important;
+  }
+
+  .hero-main,
+  .timeline-panel,
+  .skill-panel {
+    padding: 0 !important;
+  }
+}

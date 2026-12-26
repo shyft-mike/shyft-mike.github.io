@@ -1,0 +1,179 @@
+@use 'breakpoints' as bp;
+
+.meta {
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+.link-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid var(--tint);
+  padding: 10px 14px;
+  font-size: 14px;
+  font-weight: 650;
+  color: var(--text);
+  box-shadow: inset 0 1px 0 color-mix(in srgb, var(--accent) 12%, transparent);
+  -webkit-font-smoothing: antialiased;
+  transition:
+    background 0.18s,
+    border 0.18s,
+    transform 0.18s;
+  white-space: nowrap;
+  cursor: pointer;
+  background: #0004;
+  border-radius: 5px;
+  font-family: ui-monospace, monospace;
+  text-shadow: 1px 1px #000;
+
+  &:hover {
+    background: var(--accent-bg);
+    transform: translateY(-1px);
+  }
+
+  &.primary {
+    font-weight: 750;
+    background: linear-gradient(
+      135deg,
+      var(--mako-win-tl),
+      var(--mako-win-tr)
+    ) !important;
+    color: #fff !important;
+    border: 2px solid var(--mako-border-light) !important;
+    box-shadow:
+      inset 0 0 0 1px var(--mako-border-inner),
+      0 0 0 1px var(--mako-border-slope) !important;
+    border-radius: 6px;
+
+    &:hover {
+      background: var(--accent-strong) !important;
+    }
+  }
+}
+
+.mako-window,
+.mako-button,
+.mako-badge {
+  -webkit-font-smoothing: antialiased;
+}
+
+.mako-window {
+  text-shadow: var(--mako-text-shadow);
+}
+
+.mako-button {
+  font-family: var(--mako-font-pixel);
+  font-size: 12px;
+  line-height: 1.6;
+  padding: 8px 13px;
+  min-height: 39px;
+  white-space: normal;
+  text-shadow: 1px 1px 0 #000;
+  transition:
+    filter 0.16s,
+    transform 0.16s;
+
+  &::before {
+    display: none !important;
+  }
+
+  &:hover:not(:disabled) {
+    filter: brightness(1.25);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--accent) !important;
+  }
+
+  &.primary {
+    color: #fff;
+    font-size: 13px;
+    background: linear-gradient(135deg, var(--mako-win-tl), var(--mako-win-tr));
+    padding: 12px 18px;
+  }
+}
+
+.mako-button--ghost {
+  padding: 7px 9px;
+
+  &:hover:not(:disabled) {
+    background: #ffffff12;
+  }
+}
+
+.panel {
+  padding: 23px;
+  line-height: 1.55;
+  overflow: visible;
+
+  p {
+    color: #e2e7f5;
+  }
+}
+
+.section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 20px;
+  padding: 0 1px;
+
+  @media (max-width: bp.$phone) {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+
+  h2 {
+    line-height: 1.18;
+    margin-bottom: 6px;
+    font-family: var(--display-font);
+    font-size: 27px;
+    letter-spacing: -0.035em;
+    font-weight: 800;
+    text-shadow: 2px 2px #000;
+    color: #fff;
+
+    @media (max-width: bp.$phone) {
+      font-size: 21px;
+    }
+
+    &::before {
+      content: '';
+      display: inline-block;
+      width: 7px;
+      height: 17px;
+      background: var(--accent);
+      margin-right: 11px;
+      box-shadow: 2px 2px #000;
+    }
+  }
+
+  p {
+    font-size: 15px;
+    color: var(--muted);
+  }
+}
+
+.tags {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.tag {
+  font-size: 12px;
+  font-family: ui-monospace, monospace;
+  padding: 4px 7px;
+  margin: 1px 0;
+  line-height: 1.2;
+  white-space: normal;
+}
